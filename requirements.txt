@@ -1,0 +1,25 @@
+# FastAPI and server
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# LangChain and core dependencies
+langchain==0.0.350
+langchain-community==0.0.10
+
+# Document loaders
+pypdf==3.17.0
+
+# Vector store
+faiss-cpu==1.7.4
+
+# Embeddings (HuggingFace) - NO API KEY NEEDED, NO LLM REQUIRED
+# PyTorch is required for sentence-transformers
+torch>=2.0.0
+sentence-transformers>=2.2.2
+transformers>=4.30.0
+
+# Note: This is a retrieval-only system - no LLM dependencies!
+# The system uses semantic search to find relevant document chunks
+# and returns them directly without any language model generation.
+
