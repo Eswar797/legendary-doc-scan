@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Chat - Chat With Your Documents</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app">
+        <div class="container">
+            <header class="header">
+                <h1>📚 Chat With Your Documents</h1>
+                <p>Upload PDF or TXT files and ask questions about them</p>
+            </header>
+
+            <!-- Document Upload Section -->
+            <section class="upload-section">
+                <h2>Upload Document</h2>
+                <div class="upload-container">
+                    <input
+                        id="file-input"
+                        type="file"
+                        accept=".pdf,.txt"
+                        class="file-input"
+                    />
+                    <button id="upload-btn" class="btn btn-primary">
+                        Upload & Process
+                    </button>
+                    <button id="clear-btn" class="btn btn-secondary">
+                        Clear Documents
+                    </button>
+                </div>
+                <p id="upload-status" class="status"></p>
+            </section>
+
+            <!-- Chat Section -->
+            <section class="chat-section">
+                <h2>Ask Questions</h2>
+                <div class="query-container">
+                    <input
+                        id="question-input"
+                        type="text"
+                        placeholder="Ask a question about your document..."
+                        class="query-input"
+                    />
+                    <button id="ask-btn" class="btn btn-primary">
+                        Ask
+                    </button>
+                </div>
+
+                <!-- Chat History -->
+                <div id="chat-history" class="chat-history"></div>
+
+                <!-- Current Answer -->
+                <div id="answer-container" class="answer-container"></div>
+            </section>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
